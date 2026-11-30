@@ -1,0 +1,12 @@
+{
+  "bin_colours_hsv": {
+    "wet_green": [[[35, 60, 40], [85, 255, 255]]],
+    "dry_blue": [[[95, 60, 40], [130, 255, 255]]]
+  },
+  "min_colour_ratio": 0.03,
+  "p_segregated_high": 0.75,
+  "p_segregated_low": 0.25,
+  "max_side": 640,
+  "model_path": "ml_training/model/segregation_mobilenetv2.keras",
+  "model_version": "seg-mnv2-0.1"
+}

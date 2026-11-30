@@ -1,0 +1,4 @@
+# requirements.txt - added dependencies for cleanup verification module
+opencv-python
+scikit-image
+# imagehash is already present from Module 4

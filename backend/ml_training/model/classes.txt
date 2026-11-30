@@ -1,0 +1,4 @@
+0:not_garbage
+1:small_litter
+2:medium
+3:large_dump

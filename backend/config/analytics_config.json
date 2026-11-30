@@ -1,0 +1,15 @@
+{
+  "sla_hours": {"large_dump": 24, "medium": 48, "small_litter": 72},
+  "severity_labels": {"large_dump": "Critical", "medium": "Major", "small_litter": "Minor"},
+  "severity_weight": {"large_dump": 3, "medium": 2, "small_litter": 1},
+  "wards": [
+    {"name": "Connaught Place", "lat": 28.6315, "lon": 77.2167},
+    {"name": "Karol Bagh", "lat": 28.6519, "lon": 77.1909},
+    {"name": "Chandni Chowk", "lat": 28.6506, "lon": 77.2303},
+    {"name": "Rohini", "lat": 28.7495, "lon": 77.0565},
+    {"name": "Janakpuri", "lat": 28.6219, "lon": 77.0878},
+    {"name": "Dwarka", "lat": 28.5921, "lon": 77.0460},
+    {"name": "Saket", "lat": 28.5245, "lon": 77.2066},
+    {"name": "Lajpat Nagar", "lat": 28.5677, "lon": 77.2433}
+  ]
+}

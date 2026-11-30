@@ -1,0 +1,15 @@
+{
+  "depot": {"lat": 28.6139, "lon": 77.2090, "name": "MCD Central Depot"},
+  "num_crews": 2,
+  "horizon_days": 3,
+  "max_sites_per_crew_per_day": 5,
+  "nudge": {
+    "max_per_campaign": 30,
+    "radius_km": 3.0,
+    "min_reputation": 30
+  },
+  "priority_weights": {
+    "risk_score": 0.6,
+    "report_count": 0.4
+  }
+}

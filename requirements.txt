@@ -1,0 +1,14 @@
+fastapi>=0.115.0
+uvicorn>=0.30.0
+sqlalchemy>=2.0.0
+python-multipart>=0.0.9
+tensorflow>=2.17.0
+ortools>=9.10.0
+scikit-learn>=1.5.0
+statsmodels>=0.14.0
+pillow>=10.0.0
+numpy>=1.26.0
+pydantic>=2.8.0
+imagehash
+opencv-python
+scikit-image

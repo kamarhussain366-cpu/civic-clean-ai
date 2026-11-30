@@ -1,0 +1,601 @@
+latitude,longitude,date,severity,hub_name,is_cluster
+28.657847,77.225481,2026-08-02T10:38:31.200294,medium,Chandni Chowk Market Hub,True
+28.625751,77.340364,2026-09-06T17:36:06.200294,large_dump,Random City Scatter,False
+28.518046,77.212485,2026-08-16T15:48:58.200294,large_dump,Saket Commercial Zone,True
+28.659944,77.228517,2026-09-28T07:01:24.200294,large_dump,Chandni Chowk Market Hub,True
+28.528183,77.223337,2026-09-19T10:50:14.200294,large_dump,Saket Commercial Zone,True
+28.639552,77.191914,2026-09-03T15:28:00.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.523945,77.195236,2026-07-14T17:44:28.200294,small_litter,Random City Scatter,False
+28.568238,77.237531,2026-10-02T17:53:07.200294,small_litter,Lajpat Nagar Commercial Hub,True
+28.572553,77.235262,2026-08-03T14:59:43.200294,small_litter,Lajpat Nagar Commercial Hub,True
+28.525277,77.219375,2026-09-26T16:32:54.200294,large_dump,Saket Commercial Zone,True
+28.658798,77.234435,2026-09-18T15:27:29.200294,medium,Chandni Chowk Market Hub,True
+28.574934,77.237538,2026-08-20T08:39:40.200294,medium,Lajpat Nagar Commercial Hub,True
+28.709015,77.129981,2026-07-19T16:00:20.200294,large_dump,Rohini Transport Terminal,True
+28.712103,77.122801,2026-08-12T17:36:49.200294,medium,Rohini Transport Terminal,True
+28.610779,77.193288,2026-08-29T16:46:57.200294,medium,Random City Scatter,False
+28.527955,77.208275,2026-08-22T16:46:20.200294,medium,Saket Commercial Zone,True
+28.712829,77.116325,2026-07-21T18:51:21.200294,large_dump,Rohini Transport Terminal,True
+28.644047,77.196308,2026-07-14T20:04:23.200294,medium,Karol Bagh Commercial Interchange,True
+28.518157,77.215424,2026-07-21T14:50:20.200294,large_dump,Saket Commercial Zone,True
+28.68092,77.283591,2026-08-06T17:28:54.200294,medium,Random City Scatter,False
+28.729513,77.180475,2026-07-12T14:08:29.200294,small_litter,Random City Scatter,False
+28.650262,77.186551,2026-09-06T09:43:18.200294,medium,Karol Bagh Commercial Interchange,True
+28.574931,77.236431,2026-09-29T16:41:34.200294,medium,Lajpat Nagar Commercial Hub,True
+28.67913,77.181031,2026-08-13T12:57:31.200294,small_litter,Random City Scatter,False
+28.574658,77.242183,2026-08-20T16:37:25.200294,medium,Lajpat Nagar Commercial Hub,True
+28.544238,77.349018,2026-10-01T20:18:44.200294,small_litter,Random City Scatter,False
+28.658904,77.222554,2026-09-26T21:26:54.200294,large_dump,Chandni Chowk Market Hub,True
+28.493824,77.19884,2026-08-30T14:06:50.200294,large_dump,Random City Scatter,False
+28.519046,77.213183,2026-08-01T19:03:06.200294,large_dump,Saket Commercial Zone,True
+28.652727,77.182088,2026-10-03T08:43:06.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.527165,77.221993,2026-09-21T09:12:04.200294,large_dump,Saket Commercial Zone,True
+28.646492,77.324416,2026-07-31T11:09:08.200294,small_litter,Random City Scatter,False
+28.719521,77.121237,2026-09-25T14:46:11.200294,small_litter,Random City Scatter,False
+28.651553,77.196521,2026-07-18T20:26:36.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.678298,77.154829,2026-08-01T10:01:07.200294,small_litter,Random City Scatter,False
+28.647874,77.228629,2026-09-02T08:09:47.200294,medium,Chandni Chowk Market Hub,True
+28.655712,77.186874,2026-07-26T14:57:02.200294,medium,Karol Bagh Commercial Interchange,True
+28.594806,77.320069,2026-09-20T14:19:40.200294,small_litter,Random City Scatter,False
+28.720821,77.11653,2026-08-02T19:44:59.200294,large_dump,Rohini Transport Terminal,True
+28.570718,77.240318,2026-07-19T13:35:28.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.709723,77.218687,2026-08-31T21:08:54.200294,large_dump,Random City Scatter,False
+28.723611,77.130914,2026-08-18T14:14:10.200294,medium,Rohini Transport Terminal,True
+28.724068,77.117665,2026-08-02T12:22:19.200294,medium,Rohini Transport Terminal,True
+28.650521,77.232105,2026-08-09T10:18:23.200294,medium,Chandni Chowk Market Hub,True
+28.575437,77.323415,2026-09-20T15:45:52.200294,small_litter,Random City Scatter,False
+28.70135,77.156974,2026-08-17T19:35:20.200294,medium,Random City Scatter,False
+28.643855,77.187778,2026-09-17T19:28:33.200294,small_litter,Karol Bagh Commercial Interchange,True
+28.587949,77.053987,2026-09-15T13:14:31.200294,medium,Random City Scatter,False
+28.653781,77.186566,2026-09-03T11:22:49.200294,medium,Karol Bagh Commercial Interchange,True
+28.725366,77.127446,2026-09-19T20:49:19.200294,large_dump,Rohini Transport Terminal,True
+28.65154,77.181948,2026-07-21T19:30:56.200294,small_litter,Karol Bagh Commercial Interchange,True
+28.708851,77.122625,2026-09-20T15:10:23.200294,medium,Rohini Transport Terminal,True
+28.651302,77.232784,2026-08-02T19:51:17.200294,large_dump,Chandni Chowk Market Hub,True
+28.56365,77.075711,2026-09-16T19:24:27.200294,small_litter,Random City Scatter,False
+28.720428,77.123526,2026-08-17T17:32:42.200294,medium,Rohini Transport Terminal,True
+28.686598,77.190339,2026-07-15T13:42:40.200294,medium,Random City Scatter,False
+28.655422,77.085507,2026-07-31T19:05:46.200294,medium,Random City Scatter,False
+28.48575,77.345591,2026-08-04T18:12:35.200294,medium,Random City Scatter,False
+28.645326,77.186146,2026-08-15T19:49:38.200294,medium,Karol Bagh Commercial Interchange,True
+28.638498,77.203321,2026-08-16T14:52:23.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.644774,77.095489,2026-09-14T15:58:02.200294,medium,Random City Scatter,False
+28.56845,77.237113,2026-08-20T07:34:54.200294,small_litter,Lajpat Nagar Commercial Hub,True
+28.588504,77.080848,2026-08-22T21:38:21.200294,medium,Random City Scatter,False
+28.567098,77.25308,2026-09-01T10:23:20.200294,small_litter,Lajpat Nagar Commercial Hub,True
+28.657483,77.239033,2026-10-03T11:29:07.200294,medium,Chandni Chowk Market Hub,True
+28.522592,77.220789,2026-08-16T09:41:33.200294,medium,Saket Commercial Zone,True
+28.581803,77.228619,2026-08-17T09:57:48.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.564416,77.152968,2026-09-04T15:53:59.200294,medium,Random City Scatter,False
+28.599497,77.133688,2026-08-09T14:13:07.200294,small_litter,Random City Scatter,False
+28.529002,77.213136,2026-09-28T10:10:09.200294,medium,Saket Commercial Zone,True
+28.657709,77.225951,2026-09-26T15:00:39.200294,medium,Chandni Chowk Market Hub,True
+28.717266,77.135236,2026-09-20T21:58:16.200294,medium,Rohini Transport Terminal,True
+28.6507,77.190537,2026-09-26T19:30:19.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.697415,77.267643,2026-07-14T19:19:23.200294,small_litter,Random City Scatter,False
+28.579064,77.209462,2026-07-30T14:30:51.200294,small_litter,Random City Scatter,False
+28.709267,77.177001,2026-08-15T16:34:53.200294,small_litter,Random City Scatter,False
+28.485221,77.275485,2026-08-16T11:02:48.200294,medium,Random City Scatter,False
+28.654605,77.228854,2026-09-21T15:53:19.200294,large_dump,Chandni Chowk Market Hub,True
+28.574332,77.112876,2026-09-26T08:16:16.200294,small_litter,Random City Scatter,False
+28.724872,77.120118,2026-09-05T07:00:11.200294,large_dump,Rohini Transport Terminal,True
+28.554849,77.200063,2026-08-18T09:37:02.200294,medium,Random City Scatter,False
+28.531645,77.217288,2026-08-30T08:49:08.200294,large_dump,Saket Commercial Zone,True
+28.69358,77.313197,2026-09-30T10:22:52.200294,large_dump,Random City Scatter,False
+28.556339,77.225373,2026-09-21T16:01:28.200294,small_litter,Random City Scatter,False
+28.663082,77.226849,2026-09-27T17:07:09.200294,medium,Chandni Chowk Market Hub,True
+28.566187,77.237922,2026-08-08T19:59:37.200294,medium,Lajpat Nagar Commercial Hub,True
+28.660519,77.226114,2026-07-10T13:11:33.200294,small_litter,Chandni Chowk Market Hub,True
+28.643885,77.187363,2026-09-06T21:26:40.200294,medium,Karol Bagh Commercial Interchange,True
+28.727158,77.125325,2026-08-16T07:47:29.200294,medium,Rohini Transport Terminal,True
+28.665451,77.246675,2026-07-11T08:34:10.200294,large_dump,Chandni Chowk Market Hub,True
+28.658633,77.345639,2026-09-22T20:20:40.200294,medium,Random City Scatter,False
+28.653272,77.230786,2026-09-05T07:21:29.200294,large_dump,Chandni Chowk Market Hub,True
+28.72585,77.120027,2026-09-21T12:26:28.200294,large_dump,Rohini Transport Terminal,True
+28.658581,77.228396,2026-08-06T19:49:32.200294,large_dump,Chandni Chowk Market Hub,True
+28.725056,77.293724,2026-07-14T12:41:16.200294,large_dump,Random City Scatter,False
+28.501794,77.095622,2026-08-09T20:33:34.200294,small_litter,Random City Scatter,False
+28.60885,77.081557,2026-09-04T19:40:52.200294,small_litter,Random City Scatter,False
+28.659999,77.230654,2026-08-11T18:31:52.200294,medium,Chandni Chowk Market Hub,True
+28.525393,77.223229,2026-08-19T08:41:12.200294,medium,Saket Commercial Zone,True
+28.489569,77.334771,2026-07-11T19:02:20.200294,small_litter,Random City Scatter,False
+28.638074,77.183063,2026-09-25T17:20:04.200294,medium,Karol Bagh Commercial Interchange,True
+28.655041,77.23237,2026-08-11T21:37:35.200294,large_dump,Chandni Chowk Market Hub,True
+28.491569,77.192824,2026-09-13T14:23:58.200294,medium,Random City Scatter,False
+28.526598,77.329826,2026-09-08T09:18:13.200294,medium,Random City Scatter,False
+28.594284,77.243421,2026-07-18T09:49:29.200294,small_litter,Random City Scatter,False
+28.622808,77.169249,2026-10-01T09:00:22.200294,small_litter,Random City Scatter,False
+28.649647,77.197465,2026-07-25T14:06:19.200294,medium,Karol Bagh Commercial Interchange,True
+28.732837,77.114597,2026-09-30T16:52:44.200294,medium,Rohini Transport Terminal,True
+28.726731,77.112655,2026-08-05T20:53:08.200294,medium,Rohini Transport Terminal,True
+28.654057,77.233034,2026-09-28T16:54:19.200294,medium,Chandni Chowk Market Hub,True
+28.591296,77.259664,2026-07-13T20:33:02.200294,small_litter,Random City Scatter,False
+28.518293,77.210766,2026-07-12T08:27:06.200294,large_dump,Saket Commercial Zone,True
+28.701388,77.108651,2026-07-16T12:39:08.200294,medium,Random City Scatter,False
+28.644863,77.183952,2026-08-10T09:05:15.200294,medium,Karol Bagh Commercial Interchange,True
+28.483919,77.210795,2026-07-14T10:57:57.200294,medium,Random City Scatter,False
+28.664259,77.251296,2026-09-22T15:35:37.200294,medium,Random City Scatter,False
+28.650955,77.196314,2026-09-25T07:46:21.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.671731,77.30363,2026-08-05T20:11:38.200294,small_litter,Random City Scatter,False
+28.470037,77.24355,2026-07-12T13:05:05.200294,medium,Random City Scatter,False
+28.52979,77.23191,2026-10-01T07:31:53.200294,small_litter,Random City Scatter,False
+28.715301,77.190335,2026-09-14T17:30:32.200294,small_litter,Random City Scatter,False
+28.496105,77.069888,2026-09-14T17:25:08.200294,medium,Random City Scatter,False
+28.572441,77.235516,2026-07-10T07:42:11.200294,small_litter,Lajpat Nagar Commercial Hub,True
+28.719391,77.117075,2026-09-16T09:47:21.200294,large_dump,Rohini Transport Terminal,True
+28.547185,77.244169,2026-09-01T09:23:26.200294,small_litter,Random City Scatter,False
+28.472174,77.096063,2026-09-24T20:21:41.200294,small_litter,Random City Scatter,False
+28.655066,77.207051,2026-09-03T10:12:58.200294,small_litter,Random City Scatter,False
+28.663837,77.191348,2026-09-15T10:24:17.200294,small_litter,Random City Scatter,False
+28.627726,77.128586,2026-08-11T16:39:01.200294,medium,Random City Scatter,False
+28.656919,77.227175,2026-08-15T15:39:59.200294,small_litter,Chandni Chowk Market Hub,True
+28.549735,77.141321,2026-08-23T07:35:25.200294,medium,Random City Scatter,False
+28.655308,77.195947,2026-08-18T14:53:32.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.649501,77.234148,2026-08-28T14:18:10.200294,medium,Chandni Chowk Market Hub,True
+28.735801,77.071116,2026-08-28T12:05:22.200294,small_litter,Random City Scatter,False
+28.630731,77.325385,2026-08-10T21:42:40.200294,small_litter,Random City Scatter,False
+28.658947,77.227794,2026-09-17T10:11:20.200294,large_dump,Chandni Chowk Market Hub,True
+28.477788,77.249056,2026-07-14T09:21:36.200294,small_litter,Random City Scatter,False
+28.600007,77.143086,2026-08-28T21:39:01.200294,small_litter,Random City Scatter,False
+28.711334,77.126604,2026-08-18T16:18:02.200294,large_dump,Rohini Transport Terminal,True
+28.650345,77.224908,2026-08-18T16:29:57.200294,medium,Chandni Chowk Market Hub,True
+28.710351,77.128516,2026-07-15T18:14:28.200294,small_litter,Rohini Transport Terminal,True
+28.572922,77.242149,2026-09-14T10:19:03.200294,medium,Lajpat Nagar Commercial Hub,True
+28.561778,77.239786,2026-09-05T15:35:59.200294,small_litter,Lajpat Nagar Commercial Hub,True
+28.724401,77.114563,2026-10-01T21:09:11.200294,medium,Rohini Transport Terminal,True
+28.650294,77.193064,2026-08-09T17:39:20.200294,medium,Karol Bagh Commercial Interchange,True
+28.524573,77.210777,2026-08-26T10:41:22.200294,medium,Saket Commercial Zone,True
+28.708722,77.244475,2026-09-06T20:35:33.200294,small_litter,Random City Scatter,False
+28.603734,77.342486,2026-08-17T14:29:15.200294,small_litter,Random City Scatter,False
+28.529254,77.204412,2026-07-10T20:58:42.200294,large_dump,Saket Commercial Zone,True
+28.657183,77.235722,2026-07-16T09:34:24.200294,large_dump,Chandni Chowk Market Hub,True
+28.526944,77.167397,2026-09-08T20:47:57.200294,medium,Random City Scatter,False
+28.660318,77.226967,2026-08-22T07:23:31.200294,medium,Chandni Chowk Market Hub,True
+28.512971,77.084807,2026-08-10T17:11:19.200294,small_litter,Random City Scatter,False
+28.650153,77.23233,2026-08-04T19:24:58.200294,large_dump,Chandni Chowk Market Hub,True
+28.652755,77.222768,2026-07-23T21:36:33.200294,medium,Chandni Chowk Market Hub,True
+28.624908,77.314601,2026-09-06T09:19:22.200294,medium,Random City Scatter,False
+28.731141,77.120948,2026-10-03T18:15:48.200294,small_litter,Rohini Transport Terminal,True
+28.647993,77.178884,2026-09-19T07:40:19.200294,medium,Karol Bagh Commercial Interchange,True
+28.64463,77.198127,2026-10-07T17:40:11.200294,small_litter,Karol Bagh Commercial Interchange,True
+28.544516,77.176046,2026-09-15T13:30:54.200294,small_litter,Random City Scatter,False
+28.714957,77.117864,2026-08-25T17:48:51.200294,medium,Rohini Transport Terminal,True
+28.645499,77.184213,2026-08-09T18:36:02.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.529332,77.059904,2026-09-12T08:22:24.200294,medium,Random City Scatter,False
+28.668493,77.105474,2026-08-25T09:34:45.200294,small_litter,Random City Scatter,False
+28.527705,77.216657,2026-08-02T07:00:06.200294,medium,Saket Commercial Zone,True
+28.660774,77.231496,2026-08-19T10:26:05.200294,medium,Chandni Chowk Market Hub,True
+28.70939,77.193693,2026-10-01T19:40:31.200294,medium,Random City Scatter,False
+28.722448,77.130838,2026-09-13T08:20:54.200294,medium,Rohini Transport Terminal,True
+28.632241,77.255092,2026-07-22T15:30:09.200294,large_dump,Random City Scatter,False
+28.644196,77.184968,2026-09-20T20:59:24.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.660703,77.22152,2026-07-10T19:16:08.200294,large_dump,Chandni Chowk Market Hub,True
+28.721438,77.200182,2026-07-23T13:38:44.200294,small_litter,Random City Scatter,False
+28.660383,77.236894,2026-08-09T12:31:57.200294,small_litter,Random City Scatter,False
+28.512352,77.055131,2026-09-27T19:10:13.200294,small_litter,Random City Scatter,False
+28.530522,77.226737,2026-07-18T20:47:33.200294,large_dump,Saket Commercial Zone,True
+28.62396,77.136359,2026-07-14T12:30:32.200294,small_litter,Random City Scatter,False
+28.573067,77.244882,2026-09-04T21:30:45.200294,medium,Lajpat Nagar Commercial Hub,True
+28.565273,77.267246,2026-08-10T21:02:41.200294,small_litter,Random City Scatter,False
+28.524825,77.217907,2026-07-09T08:18:25.200294,large_dump,Saket Commercial Zone,True
+28.575435,77.153107,2026-08-05T12:25:43.200294,medium,Random City Scatter,False
+28.723511,77.133802,2026-09-28T14:21:04.200294,medium,Rohini Transport Terminal,True
+28.643167,77.18698,2026-10-05T11:00:53.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.671805,77.253469,2026-07-12T19:19:29.200294,large_dump,Random City Scatter,False
+28.727241,77.118881,2026-08-06T12:23:19.200294,large_dump,Rohini Transport Terminal,True
+28.644357,77.235287,2026-09-01T10:40:44.200294,large_dump,Chandni Chowk Market Hub,True
+28.519053,77.217805,2026-08-11T10:39:09.200294,medium,Saket Commercial Zone,True
+28.71578,77.128948,2026-09-30T11:03:22.200294,medium,Rohini Transport Terminal,True
+28.477052,77.170068,2026-08-13T19:08:35.200294,small_litter,Random City Scatter,False
+28.655027,77.192546,2026-09-03T14:48:09.200294,medium,Karol Bagh Commercial Interchange,True
+28.571856,77.239909,2026-07-27T07:41:32.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.529949,77.214927,2026-09-02T08:21:40.200294,medium,Saket Commercial Zone,True
+28.715538,77.121969,2026-08-18T08:14:58.200294,medium,Rohini Transport Terminal,True
+28.711143,77.128737,2026-08-05T20:50:43.200294,large_dump,Rohini Transport Terminal,True
+28.658604,77.231224,2026-09-29T17:51:02.200294,medium,Chandni Chowk Market Hub,True
+28.652018,77.317493,2026-07-15T19:52:37.200294,small_litter,Random City Scatter,False
+28.707192,77.245325,2026-08-12T07:54:55.200294,small_litter,Random City Scatter,False
+28.707432,77.077526,2026-09-13T15:24:28.200294,medium,Random City Scatter,False
+28.653867,77.197745,2026-08-05T09:09:25.200294,medium,Karol Bagh Commercial Interchange,True
+28.643518,77.186624,2026-08-03T17:21:19.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.611258,77.071511,2026-07-15T11:28:13.200294,small_litter,Random City Scatter,False
+28.471268,77.190749,2026-09-04T14:10:59.200294,small_litter,Random City Scatter,False
+28.645974,77.18326,2026-08-18T07:10:47.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.734033,77.313915,2026-08-28T21:39:01.200294,small_litter,Random City Scatter,False
+28.641426,77.239969,2026-07-16T21:44:14.200294,large_dump,Chandni Chowk Market Hub,True
+28.525413,77.212853,2026-09-05T14:06:49.200294,large_dump,Saket Commercial Zone,True
+28.48852,77.101738,2026-10-04T11:22:43.200294,small_litter,Random City Scatter,False
+28.602619,77.107426,2026-07-16T13:17:57.200294,small_litter,Random City Scatter,False
+28.562031,77.2353,2026-08-20T14:50:02.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.653465,77.202714,2026-08-13T18:36:01.200294,medium,Random City Scatter,False
+28.529165,77.181974,2026-07-16T19:59:25.200294,medium,Random City Scatter,False
+28.711361,77.113007,2026-09-24T10:59:14.200294,small_litter,Rohini Transport Terminal,True
+28.470204,77.056813,2026-08-06T13:33:21.200294,small_litter,Random City Scatter,False
+28.65156,77.232055,2026-09-01T15:19:12.200294,medium,Chandni Chowk Market Hub,True
+28.643064,77.186456,2026-09-02T17:49:38.200294,medium,Karol Bagh Commercial Interchange,True
+28.652638,77.228679,2026-09-08T21:16:12.200294,large_dump,Chandni Chowk Market Hub,True
+28.743176,77.168626,2026-09-20T12:14:28.200294,small_litter,Random City Scatter,False
+28.569841,77.229405,2026-07-13T17:59:04.200294,medium,Lajpat Nagar Commercial Hub,True
+28.666258,77.235654,2026-08-02T11:56:04.200294,medium,Chandni Chowk Market Hub,True
+28.522678,77.230662,2026-09-01T14:59:16.200294,medium,Saket Commercial Zone,True
+28.526645,77.216796,2026-09-14T13:24:05.200294,medium,Saket Commercial Zone,True
+28.521442,77.215115,2026-08-15T10:10:35.200294,medium,Saket Commercial Zone,True
+28.595395,77.2002,2026-09-02T16:28:10.200294,medium,Random City Scatter,False
+28.552037,77.337864,2026-07-18T12:46:38.200294,small_litter,Random City Scatter,False
+28.726302,77.263514,2026-09-13T14:49:49.200294,small_litter,Random City Scatter,False
+28.7162,77.127043,2026-07-29T10:31:37.200294,large_dump,Rohini Transport Terminal,True
+28.548923,77.123077,2026-07-10T18:18:58.200294,medium,Random City Scatter,False
+28.549018,77.074408,2026-08-14T18:03:47.200294,small_litter,Random City Scatter,False
+28.658917,77.234685,2026-09-27T19:45:29.200294,medium,Chandni Chowk Market Hub,True
+28.525671,77.340339,2026-08-17T10:23:12.200294,small_litter,Random City Scatter,False
+28.567062,77.245379,2026-10-04T13:26:11.200294,medium,Lajpat Nagar Commercial Hub,True
+28.578934,77.138372,2026-07-19T07:01:04.200294,small_litter,Random City Scatter,False
+28.61428,77.275541,2026-09-22T10:06:08.200294,medium,Random City Scatter,False
+28.725952,77.196887,2026-07-11T07:12:45.200294,small_litter,Random City Scatter,False
+28.710181,77.345819,2026-09-09T09:30:05.200294,small_litter,Random City Scatter,False
+28.585844,77.226889,2026-08-16T11:08:57.200294,medium,Random City Scatter,False
+28.665557,77.095417,2026-07-09T10:23:57.200294,small_litter,Random City Scatter,False
+28.553224,77.230869,2026-07-26T14:42:22.200294,medium,Random City Scatter,False
+28.612396,77.052501,2026-08-24T21:05:44.200294,small_litter,Random City Scatter,False
+28.651009,77.187656,2026-07-16T17:44:06.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.643586,77.187337,2026-09-13T18:04:27.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.526454,77.214524,2026-07-20T11:49:00.200294,large_dump,Saket Commercial Zone,True
+28.581567,77.235009,2026-09-10T14:09:02.200294,medium,Lajpat Nagar Commercial Hub,True
+28.527591,77.210466,2026-09-06T16:18:59.200294,large_dump,Saket Commercial Zone,True
+28.710211,77.14456,2026-08-02T09:20:35.200294,medium,Random City Scatter,False
+28.653878,77.22735,2026-08-31T18:01:12.200294,large_dump,Chandni Chowk Market Hub,True
+28.657624,77.233613,2026-10-04T20:08:37.200294,medium,Chandni Chowk Market Hub,True
+28.503676,77.305447,2026-09-16T07:17:10.200294,medium,Random City Scatter,False
+28.523871,77.213271,2026-08-08T09:48:11.200294,large_dump,Saket Commercial Zone,True
+28.517538,77.16002,2026-09-22T19:50:44.200294,small_litter,Random City Scatter,False
+28.663638,77.232,2026-07-10T21:02:45.200294,medium,Chandni Chowk Market Hub,True
+28.504612,77.221955,2026-09-05T10:33:16.200294,small_litter,Random City Scatter,False
+28.488523,77.066225,2026-08-01T08:09:24.200294,small_litter,Random City Scatter,False
+28.519894,77.22145,2026-09-13T12:45:21.200294,medium,Saket Commercial Zone,True
+28.74455,77.303686,2026-08-06T20:26:22.200294,small_litter,Random City Scatter,False
+28.563166,77.230687,2026-07-16T17:47:05.200294,medium,Lajpat Nagar Commercial Hub,True
+28.527379,77.21208,2026-09-21T20:59:55.200294,small_litter,Saket Commercial Zone,True
+28.729521,77.129387,2026-09-29T17:46:56.200294,medium,Rohini Transport Terminal,True
+28.529178,77.223395,2026-09-11T13:58:59.200294,medium,Saket Commercial Zone,True
+28.574616,77.248157,2026-09-17T19:31:49.200294,medium,Lajpat Nagar Commercial Hub,True
+28.714147,77.12137,2026-08-23T10:06:06.200294,medium,Rohini Transport Terminal,True
+28.648305,77.231688,2026-08-20T18:20:31.200294,medium,Chandni Chowk Market Hub,True
+28.643177,77.180613,2026-08-10T20:56:01.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.463725,77.291407,2026-08-06T14:26:49.200294,small_litter,Random City Scatter,False
+28.735862,77.337612,2026-08-09T21:06:40.200294,small_litter,Random City Scatter,False
+28.518382,77.252209,2026-08-26T12:14:34.200294,small_litter,Random City Scatter,False
+28.506144,77.124937,2026-08-02T21:07:04.200294,large_dump,Random City Scatter,False
+28.468397,77.23679,2026-07-20T14:58:40.200294,small_litter,Random City Scatter,False
+28.667033,77.221724,2026-10-07T21:59:17.200294,medium,Chandni Chowk Market Hub,True
+28.574232,77.236215,2026-08-22T16:17:18.200294,medium,Lajpat Nagar Commercial Hub,True
+28.561234,77.239227,2026-07-29T16:48:16.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.46151,77.295878,2026-09-08T16:44:31.200294,small_litter,Random City Scatter,False
+28.570476,77.280815,2026-08-30T18:09:38.200294,small_litter,Random City Scatter,False
+28.713699,77.133664,2026-08-05T17:55:44.200294,large_dump,Rohini Transport Terminal,True
+28.56765,77.242789,2026-09-27T11:58:58.200294,small_litter,Random City Scatter,False
+28.575081,77.237696,2026-07-17T08:02:16.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.717018,77.182255,2026-09-13T12:26:04.200294,small_litter,Random City Scatter,False
+28.550723,77.206932,2026-07-29T21:22:36.200294,large_dump,Random City Scatter,False
+28.58025,77.243166,2026-07-17T18:59:45.200294,medium,Lajpat Nagar Commercial Hub,True
+28.520973,77.223296,2026-09-27T11:27:19.200294,large_dump,Saket Commercial Zone,True
+28.715277,77.104242,2026-09-15T16:09:53.200294,medium,Rohini Transport Terminal,True
+28.561768,77.236062,2026-10-04T19:48:06.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.654,77.235822,2026-08-20T09:36:50.200294,medium,Chandni Chowk Market Hub,True
+28.571838,77.242588,2026-10-04T19:22:10.200294,medium,Lajpat Nagar Commercial Hub,True
+28.674433,77.063198,2026-08-07T18:33:06.200294,medium,Random City Scatter,False
+28.646377,77.186076,2026-09-16T09:24:26.200294,medium,Karol Bagh Commercial Interchange,True
+28.521808,77.21143,2026-08-13T18:44:17.200294,medium,Saket Commercial Zone,True
+28.585005,77.292142,2026-08-29T07:37:15.200294,small_litter,Random City Scatter,False
+28.566398,77.229278,2026-07-15T14:52:58.200294,medium,Lajpat Nagar Commercial Hub,True
+28.715609,77.131627,2026-07-28T12:06:36.200294,large_dump,Rohini Transport Terminal,True
+28.660375,77.229167,2026-08-19T18:29:01.200294,large_dump,Chandni Chowk Market Hub,True
+28.723154,77.116154,2026-09-21T18:29:33.200294,large_dump,Rohini Transport Terminal,True
+28.558215,77.072907,2026-09-07T11:37:27.200294,small_litter,Random City Scatter,False
+28.652996,77.189951,2026-08-29T14:49:31.200294,medium,Karol Bagh Commercial Interchange,True
+28.723446,77.125712,2026-10-07T09:32:01.200294,medium,Rohini Transport Terminal,True
+28.579175,77.235965,2026-08-31T17:11:07.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.521094,77.220758,2026-07-29T14:56:04.200294,large_dump,Saket Commercial Zone,True
+28.569505,77.266956,2026-09-04T12:23:48.200294,small_litter,Random City Scatter,False
+28.560355,77.242725,2026-08-19T09:35:55.200294,medium,Lajpat Nagar Commercial Hub,True
+28.707207,77.16891,2026-08-16T20:20:17.200294,medium,Random City Scatter,False
+28.563728,77.232006,2026-08-24T21:49:20.200294,medium,Lajpat Nagar Commercial Hub,True
+28.570179,77.175457,2026-09-30T13:31:00.200294,medium,Random City Scatter,False
+28.467909,77.149155,2026-09-25T19:25:57.200294,small_litter,Random City Scatter,False
+28.516402,77.185488,2026-07-26T08:32:38.200294,small_litter,Random City Scatter,False
+28.716887,77.115847,2026-09-12T17:32:43.200294,large_dump,Rohini Transport Terminal,True
+28.647444,77.185673,2026-09-04T21:00:05.200294,medium,Karol Bagh Commercial Interchange,True
+28.66182,77.221723,2026-07-30T13:56:51.200294,small_litter,Chandni Chowk Market Hub,True
+28.629157,77.236594,2026-07-24T17:57:59.200294,small_litter,Random City Scatter,False
+28.568339,77.241654,2026-09-16T17:29:29.200294,medium,Lajpat Nagar Commercial Hub,True
+28.664379,77.224995,2026-07-21T19:53:34.200294,medium,Chandni Chowk Market Hub,True
+28.53129,77.220213,2026-08-07T16:19:36.200294,large_dump,Saket Commercial Zone,True
+28.646756,77.135082,2026-08-17T14:13:20.200294,small_litter,Random City Scatter,False
+28.652677,77.229568,2026-08-23T16:55:58.200294,large_dump,Chandni Chowk Market Hub,True
+28.560107,77.318359,2026-10-04T15:58:39.200294,small_litter,Random City Scatter,False
+28.714509,77.129772,2026-10-02T10:21:47.200294,large_dump,Rohini Transport Terminal,True
+28.562326,77.238202,2026-10-03T13:56:54.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.503765,77.254409,2026-08-06T17:06:38.200294,large_dump,Random City Scatter,False
+28.53156,77.171723,2026-09-07T20:37:53.200294,small_litter,Random City Scatter,False
+28.727278,77.117289,2026-07-15T09:42:56.200294,large_dump,Rohini Transport Terminal,True
+28.71237,77.138332,2026-07-16T21:56:32.200294,small_litter,Rohini Transport Terminal,True
+28.693181,77.150353,2026-08-22T18:49:45.200294,medium,Random City Scatter,False
+28.653948,77.225753,2026-07-18T07:11:00.200294,medium,Chandni Chowk Market Hub,True
+28.450695,77.069455,2026-09-11T16:53:17.200294,small_litter,Random City Scatter,False
+28.649878,77.195776,2026-08-26T12:46:08.200294,medium,Karol Bagh Commercial Interchange,True
+28.575545,77.239512,2026-07-13T12:13:24.200294,medium,Lajpat Nagar Commercial Hub,True
+28.560587,77.166359,2026-08-29T11:09:44.200294,small_litter,Random City Scatter,False
+28.570405,77.244033,2026-07-17T20:08:48.200294,small_litter,Lajpat Nagar Commercial Hub,True
+28.660135,77.220366,2026-08-23T08:48:07.200294,medium,Chandni Chowk Market Hub,True
+28.720008,77.122997,2026-07-26T14:31:56.200294,medium,Rohini Transport Terminal,True
+28.530059,77.227485,2026-08-31T17:33:35.200294,medium,Saket Commercial Zone,True
+28.749369,77.163492,2026-09-01T10:32:32.200294,small_litter,Random City Scatter,False
+28.539517,77.218748,2026-07-14T15:44:41.200294,medium,Saket Commercial Zone,True
+28.58013,77.312693,2026-09-12T15:13:09.200294,small_litter,Random City Scatter,False
+28.648176,77.190864,2026-08-12T13:48:08.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.645696,77.189767,2026-07-28T08:58:52.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.712933,77.133139,2026-09-11T07:50:44.200294,medium,Rohini Transport Terminal,True
+28.526031,77.209793,2026-07-24T13:35:57.200294,medium,Saket Commercial Zone,True
+28.568103,77.231562,2026-07-28T15:04:45.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.566535,77.240615,2026-09-22T21:25:49.200294,small_litter,Lajpat Nagar Commercial Hub,True
+28.650646,77.187725,2026-08-31T09:42:46.200294,medium,Karol Bagh Commercial Interchange,True
+28.530822,77.220089,2026-07-21T21:33:52.200294,medium,Saket Commercial Zone,True
+28.570095,77.240191,2026-07-14T15:54:16.200294,medium,Lajpat Nagar Commercial Hub,True
+28.695518,77.148524,2026-08-02T08:43:34.200294,small_litter,Random City Scatter,False
+28.581951,77.078074,2026-08-17T07:26:27.200294,medium,Random City Scatter,False
+28.525147,77.213778,2026-08-09T07:05:33.200294,large_dump,Saket Commercial Zone,True
+28.531185,77.220425,2026-09-21T12:46:56.200294,medium,Saket Commercial Zone,True
+28.699853,77.316204,2026-08-05T20:16:32.200294,small_litter,Random City Scatter,False
+28.602554,77.323873,2026-09-11T11:00:13.200294,small_litter,Random City Scatter,False
+28.594264,77.158278,2026-08-31T10:10:46.200294,medium,Random City Scatter,False
+28.523857,77.206017,2026-08-02T17:36:47.200294,large_dump,Saket Commercial Zone,True
+28.569103,77.231476,2026-08-07T13:59:22.200294,small_litter,Lajpat Nagar Commercial Hub,True
+28.464855,77.191489,2026-10-03T14:15:59.200294,small_litter,Random City Scatter,False
+28.649545,77.233029,2026-07-26T12:30:49.200294,large_dump,Chandni Chowk Market Hub,True
+28.655325,77.23175,2026-08-25T21:51:30.200294,medium,Chandni Chowk Market Hub,True
+28.721047,77.124173,2026-08-24T11:30:38.200294,large_dump,Rohini Transport Terminal,True
+28.719791,77.112261,2026-07-30T12:31:24.200294,medium,Rohini Transport Terminal,True
+28.655817,77.290265,2026-08-29T11:04:41.200294,medium,Random City Scatter,False
+28.645138,77.18976,2026-08-22T15:52:10.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.72636,77.129395,2026-07-27T08:29:11.200294,small_litter,Rohini Transport Terminal,True
+28.566482,77.251424,2026-07-27T09:59:20.200294,medium,Lajpat Nagar Commercial Hub,True
+28.721886,77.13093,2026-08-16T08:47:12.200294,large_dump,Rohini Transport Terminal,True
+28.745424,77.067022,2026-10-01T21:43:49.200294,medium,Random City Scatter,False
+28.736166,77.275615,2026-08-27T11:24:52.200294,small_litter,Random City Scatter,False
+28.654685,77.235187,2026-08-15T19:21:11.200294,large_dump,Chandni Chowk Market Hub,True
+28.570836,77.238273,2026-08-08T07:50:42.200294,medium,Lajpat Nagar Commercial Hub,True
+28.65652,77.138058,2026-09-19T16:31:42.200294,small_litter,Random City Scatter,False
+28.635805,77.3352,2026-07-13T16:10:14.200294,small_litter,Random City Scatter,False
+28.646478,77.178829,2026-08-06T15:34:52.200294,medium,Karol Bagh Commercial Interchange,True
+28.643633,77.194374,2026-09-07T08:27:07.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.652642,77.239161,2026-07-22T16:08:11.200294,large_dump,Chandni Chowk Market Hub,True
+28.514564,77.123031,2026-10-01T18:38:56.200294,medium,Random City Scatter,False
+28.730143,77.189985,2026-10-07T07:02:06.200294,small_litter,Random City Scatter,False
+28.613935,77.145556,2026-10-04T21:05:06.200294,small_litter,Random City Scatter,False
+28.524767,77.224561,2026-09-06T19:26:58.200294,medium,Saket Commercial Zone,True
+28.569049,77.226964,2026-08-20T12:42:03.200294,medium,Lajpat Nagar Commercial Hub,True
+28.570665,77.237106,2026-09-27T10:47:33.200294,medium,Lajpat Nagar Commercial Hub,True
+28.511391,77.198615,2026-07-18T08:37:13.200294,small_litter,Random City Scatter,False
+28.562587,77.29414,2026-09-25T17:25:02.200294,medium,Random City Scatter,False
+28.652238,77.187519,2026-07-13T12:23:34.200294,medium,Karol Bagh Commercial Interchange,True
+28.711368,77.117558,2026-08-08T18:52:26.200294,medium,Rohini Transport Terminal,True
+28.661228,77.224463,2026-08-10T09:43:58.200294,large_dump,Chandni Chowk Market Hub,True
+28.721502,77.128447,2026-09-21T17:12:52.200294,large_dump,Rohini Transport Terminal,True
+28.658378,77.225629,2026-10-01T18:22:47.200294,large_dump,Chandni Chowk Market Hub,True
+28.719215,77.118062,2026-09-03T21:52:49.200294,medium,Rohini Transport Terminal,True
+28.707688,77.159486,2026-09-29T12:24:29.200294,small_litter,Random City Scatter,False
+28.658587,77.237531,2026-09-15T21:47:32.200294,medium,Chandni Chowk Market Hub,True
+28.65954,77.32736,2026-08-16T19:14:00.200294,small_litter,Random City Scatter,False
+28.540461,77.27877,2026-09-20T13:20:59.200294,medium,Random City Scatter,False
+28.639511,77.195477,2026-07-10T15:29:54.200294,medium,Karol Bagh Commercial Interchange,True
+28.65086,77.233415,2026-08-28T20:51:39.200294,large_dump,Chandni Chowk Market Hub,True
+28.723494,77.121722,2026-08-02T08:15:58.200294,medium,Rohini Transport Terminal,True
+28.658423,77.228312,2026-09-16T14:53:50.200294,large_dump,Chandni Chowk Market Hub,True
+28.573351,77.324961,2026-09-29T20:42:22.200294,medium,Random City Scatter,False
+28.577936,77.242462,2026-08-04T07:00:42.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.565792,77.16134,2026-07-19T21:21:35.200294,small_litter,Random City Scatter,False
+28.548015,77.098074,2026-10-04T19:38:00.200294,small_litter,Random City Scatter,False
+28.522324,77.224875,2026-08-04T19:18:56.200294,medium,Saket Commercial Zone,True
+28.656295,77.232451,2026-09-07T10:23:38.200294,large_dump,Chandni Chowk Market Hub,True
+28.600004,77.148401,2026-07-11T11:30:07.200294,small_litter,Random City Scatter,False
+28.580419,77.246242,2026-10-02T12:12:16.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.723022,77.119655,2026-07-11T10:12:21.200294,large_dump,Rohini Transport Terminal,True
+28.485539,77.337525,2026-09-16T12:46:16.200294,small_litter,Random City Scatter,False
+28.636647,77.190989,2026-07-11T14:18:05.200294,small_litter,Karol Bagh Commercial Interchange,True
+28.574958,77.232743,2026-07-11T16:22:31.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.64744,77.186954,2026-10-03T20:14:38.200294,medium,Karol Bagh Commercial Interchange,True
+28.531647,77.206207,2026-09-29T16:23:22.200294,large_dump,Saket Commercial Zone,True
+28.637352,77.194065,2026-10-07T07:03:10.200294,medium,Karol Bagh Commercial Interchange,True
+28.535282,77.213206,2026-07-22T13:40:32.200294,medium,Saket Commercial Zone,True
+28.568816,77.245663,2026-09-12T15:41:09.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.655135,77.099652,2026-08-14T14:10:36.200294,small_litter,Random City Scatter,False
+28.573544,77.235228,2026-08-23T16:03:25.200294,medium,Lajpat Nagar Commercial Hub,True
+28.524795,77.210104,2026-07-21T15:55:22.200294,large_dump,Saket Commercial Zone,True
+28.721212,77.124743,2026-08-03T08:42:52.200294,large_dump,Rohini Transport Terminal,True
+28.629626,77.289664,2026-10-05T09:19:39.200294,small_litter,Random City Scatter,False
+28.579136,77.297002,2026-08-31T11:26:41.200294,large_dump,Random City Scatter,False
+28.504911,77.133682,2026-08-13T14:59:29.200294,small_litter,Random City Scatter,False
+28.719913,77.111621,2026-07-29T21:23:38.200294,medium,Rohini Transport Terminal,True
+28.718762,77.11981,2026-07-23T07:37:58.200294,large_dump,Rohini Transport Terminal,True
+28.641653,77.185672,2026-08-30T12:49:43.200294,medium,Karol Bagh Commercial Interchange,True
+28.570618,77.240653,2026-09-27T21:29:38.200294,medium,Lajpat Nagar Commercial Hub,True
+28.57375,77.250751,2026-08-28T21:34:57.200294,medium,Lajpat Nagar Commercial Hub,True
+28.550537,77.126647,2026-08-05T16:53:04.200294,small_litter,Random City Scatter,False
+28.522848,77.217924,2026-09-18T10:30:32.200294,medium,Saket Commercial Zone,True
+28.718077,77.124696,2026-08-08T11:42:35.200294,medium,Rohini Transport Terminal,True
+28.515797,77.210985,2026-07-18T16:47:40.200294,large_dump,Saket Commercial Zone,True
+28.55528,77.217814,2026-08-15T16:12:33.200294,small_litter,Random City Scatter,False
+28.706915,77.123943,2026-07-10T10:31:05.200294,large_dump,Rohini Transport Terminal,True
+28.535318,77.147807,2026-08-06T16:45:00.200294,small_litter,Random City Scatter,False
+28.502325,77.163302,2026-07-21T11:34:14.200294,large_dump,Random City Scatter,False
+28.652773,77.199398,2026-08-02T09:39:20.200294,medium,Karol Bagh Commercial Interchange,True
+28.644685,77.188702,2026-08-14T10:08:32.200294,medium,Karol Bagh Commercial Interchange,True
+28.604535,77.093876,2026-09-24T12:17:00.200294,small_litter,Random City Scatter,False
+28.583113,77.231856,2026-07-18T14:36:04.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.682849,77.226507,2026-07-28T14:09:29.200294,medium,Random City Scatter,False
+28.684514,77.254009,2026-08-12T13:19:35.200294,small_litter,Random City Scatter,False
+28.650546,77.187803,2026-07-26T09:40:37.200294,small_litter,Karol Bagh Commercial Interchange,True
+28.559674,77.239886,2026-07-27T07:12:57.200294,medium,Lajpat Nagar Commercial Hub,True
+28.594766,77.25811,2026-08-11T16:07:28.200294,small_litter,Random City Scatter,False
+28.674333,77.065649,2026-09-09T18:51:51.200294,medium,Random City Scatter,False
+28.52713,77.213408,2026-09-10T13:53:26.200294,large_dump,Saket Commercial Zone,True
+28.713931,77.134078,2026-08-19T11:19:11.200294,large_dump,Rohini Transport Terminal,True
+28.654272,77.233042,2026-09-08T11:24:33.200294,small_litter,Chandni Chowk Market Hub,True
+28.645862,77.261376,2026-07-10T16:05:20.200294,medium,Random City Scatter,False
+28.714535,77.086654,2026-09-26T07:05:00.200294,small_litter,Random City Scatter,False
+28.569752,77.246315,2026-08-24T11:13:15.200294,medium,Lajpat Nagar Commercial Hub,True
+28.492489,77.308684,2026-09-16T20:43:34.200294,small_litter,Random City Scatter,False
+28.702687,77.180722,2026-07-14T21:05:13.200294,small_litter,Random City Scatter,False
+28.662101,77.231141,2026-09-05T15:54:18.200294,medium,Chandni Chowk Market Hub,True
+28.660359,77.228613,2026-09-22T18:57:53.200294,large_dump,Chandni Chowk Market Hub,True
+28.513343,77.211233,2026-08-25T17:47:54.200294,medium,Saket Commercial Zone,True
+28.720103,77.129909,2026-08-18T10:46:28.200294,small_litter,Rohini Transport Terminal,True
+28.716429,77.126691,2026-09-24T14:33:14.200294,large_dump,Rohini Transport Terminal,True
+28.661973,77.226705,2026-08-28T16:05:05.200294,large_dump,Chandni Chowk Market Hub,True
+28.515243,77.337821,2026-07-11T20:16:33.200294,small_litter,Random City Scatter,False
+28.652105,77.339854,2026-08-09T18:50:27.200294,medium,Random City Scatter,False
+28.655724,77.229998,2026-09-26T08:18:58.200294,small_litter,Chandni Chowk Market Hub,True
+28.719012,77.064236,2026-08-11T19:40:09.200294,small_litter,Random City Scatter,False
+28.531854,77.296769,2026-09-27T15:13:29.200294,large_dump,Random City Scatter,False
+28.571255,77.239479,2026-08-28T13:24:22.200294,medium,Lajpat Nagar Commercial Hub,True
+28.652501,77.232832,2026-09-01T16:48:59.200294,medium,Chandni Chowk Market Hub,True
+28.708958,77.136246,2026-09-09T13:58:59.200294,medium,Rohini Transport Terminal,True
+28.722368,77.256619,2026-07-30T18:16:50.200294,large_dump,Random City Scatter,False
+28.647874,77.226952,2026-07-09T12:40:46.200294,medium,Chandni Chowk Market Hub,True
+28.649919,77.192682,2026-09-07T13:52:52.200294,medium,Karol Bagh Commercial Interchange,True
+28.647823,77.192511,2026-07-16T14:39:13.200294,medium,Karol Bagh Commercial Interchange,True
+28.649995,77.233846,2026-09-13T09:45:47.200294,large_dump,Chandni Chowk Market Hub,True
+28.716525,77.128836,2026-07-13T11:00:05.200294,large_dump,Rohini Transport Terminal,True
+28.728969,77.121998,2026-07-19T07:35:37.200294,small_litter,Rohini Transport Terminal,True
+28.535396,77.221976,2026-08-02T16:44:21.200294,small_litter,Random City Scatter,False
+28.565865,77.191089,2026-09-05T21:34:33.200294,medium,Random City Scatter,False
+28.655522,77.195592,2026-08-05T10:35:09.200294,medium,Karol Bagh Commercial Interchange,True
+28.535761,77.217624,2026-08-08T07:53:52.200294,large_dump,Random City Scatter,False
+28.600109,77.107676,2026-08-16T19:06:06.200294,small_litter,Random City Scatter,False
+28.652584,77.265524,2026-08-08T17:55:52.200294,small_litter,Random City Scatter,False
+28.719699,77.135929,2026-08-07T16:39:32.200294,medium,Rohini Transport Terminal,True
+28.680717,77.315708,2026-08-07T09:19:46.200294,medium,Random City Scatter,False
+28.481257,77.31652,2026-09-09T18:45:00.200294,medium,Random City Scatter,False
+28.56579,77.248979,2026-09-07T10:41:32.200294,medium,Lajpat Nagar Commercial Hub,True
+28.703839,77.111973,2026-09-23T20:33:40.200294,medium,Rohini Transport Terminal,True
+28.619516,77.251964,2026-08-08T16:31:11.200294,small_litter,Random City Scatter,False
+28.723202,77.198199,2026-09-02T17:14:58.200294,medium,Random City Scatter,False
+28.661706,77.228404,2026-08-18T09:19:01.200294,large_dump,Chandni Chowk Market Hub,True
+28.568161,77.256244,2026-10-04T12:50:50.200294,medium,Lajpat Nagar Commercial Hub,True
+28.571536,77.244865,2026-08-18T09:01:45.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.643372,77.18352,2026-08-21T14:43:46.200294,small_litter,Karol Bagh Commercial Interchange,True
+28.481247,77.051286,2026-10-01T12:49:37.200294,small_litter,Random City Scatter,False
+28.711948,77.131698,2026-09-04T09:48:14.200294,small_litter,Rohini Transport Terminal,True
+28.576849,77.22774,2026-09-03T09:52:51.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.520836,77.217027,2026-09-06T10:17:10.200294,large_dump,Saket Commercial Zone,True
+28.648078,77.179772,2026-07-19T16:58:25.200294,medium,Karol Bagh Commercial Interchange,True
+28.650482,77.221993,2026-09-07T20:24:01.200294,large_dump,Chandni Chowk Market Hub,True
+28.660422,77.23613,2026-10-03T15:44:02.200294,large_dump,Chandni Chowk Market Hub,True
+28.5737,77.23405,2026-08-04T09:39:44.200294,medium,Lajpat Nagar Commercial Hub,True
+28.522997,77.220557,2026-09-07T13:04:37.200294,medium,Saket Commercial Zone,True
+28.49328,77.052263,2026-10-04T21:29:04.200294,small_litter,Random City Scatter,False
+28.653135,77.229628,2026-09-13T20:29:10.200294,small_litter,Chandni Chowk Market Hub,True
+28.718248,77.117187,2026-08-01T14:39:03.200294,large_dump,Rohini Transport Terminal,True
+28.579304,77.186393,2026-07-13T07:40:06.200294,small_litter,Random City Scatter,False
+28.522724,77.21846,2026-07-15T07:38:31.200294,large_dump,Saket Commercial Zone,True
+28.576913,77.144879,2026-10-04T21:50:55.200294,small_litter,Random City Scatter,False
+28.583446,77.090526,2026-07-09T08:31:02.200294,small_litter,Random City Scatter,False
+28.637053,77.260838,2026-09-24T16:39:48.200294,medium,Random City Scatter,False
+28.525221,77.212034,2026-09-15T14:52:15.200294,large_dump,Saket Commercial Zone,True
+28.456449,77.130354,2026-08-23T10:25:36.200294,medium,Random City Scatter,False
+28.744444,77.110327,2026-09-06T17:53:30.200294,small_litter,Random City Scatter,False
+28.604971,77.157435,2026-10-01T11:30:15.200294,medium,Random City Scatter,False
+28.56254,77.231835,2026-09-06T10:29:41.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.710273,77.121816,2026-08-29T10:30:41.200294,medium,Rohini Transport Terminal,True
+28.528556,77.217924,2026-10-06T12:22:12.200294,medium,Saket Commercial Zone,True
+28.606799,77.13762,2026-10-07T10:28:57.200294,small_litter,Random City Scatter,False
+28.709029,77.124654,2026-08-29T13:30:45.200294,medium,Rohini Transport Terminal,True
+28.465087,77.237257,2026-08-01T16:32:10.200294,small_litter,Random City Scatter,False
+28.486257,77.31758,2026-07-21T16:43:03.200294,medium,Random City Scatter,False
+28.526326,77.219071,2026-10-04T21:19:04.200294,large_dump,Saket Commercial Zone,True
+28.716154,77.118031,2026-07-18T17:56:21.200294,medium,Rohini Transport Terminal,True
+28.521406,77.211189,2026-09-01T18:43:31.200294,medium,Saket Commercial Zone,True
+28.520246,77.21501,2026-08-10T15:24:43.200294,large_dump,Saket Commercial Zone,True
+28.526032,77.222314,2026-08-21T15:41:10.200294,large_dump,Saket Commercial Zone,True
+28.527636,77.216656,2026-08-25T11:03:23.200294,medium,Saket Commercial Zone,True
+28.478105,77.29318,2026-10-03T10:21:06.200294,small_litter,Random City Scatter,False
+28.542571,77.082644,2026-09-05T15:51:04.200294,small_litter,Random City Scatter,False
+28.525128,77.213684,2026-08-17T12:07:46.200294,small_litter,Saket Commercial Zone,True
+28.654214,77.233135,2026-08-15T10:32:31.200294,medium,Chandni Chowk Market Hub,True
+28.493595,77.290641,2026-09-10T09:55:34.200294,small_litter,Random City Scatter,False
+28.519499,77.209286,2026-07-15T20:50:11.200294,large_dump,Saket Commercial Zone,True
+28.720826,77.136592,2026-08-15T08:11:32.200294,large_dump,Rohini Transport Terminal,True
+28.719687,77.112339,2026-09-05T09:51:11.200294,medium,Rohini Transport Terminal,True
+28.720863,77.1255,2026-08-03T12:19:52.200294,medium,Rohini Transport Terminal,True
+28.507204,77.096914,2026-08-21T11:17:31.200294,small_litter,Random City Scatter,False
+28.524167,77.217275,2026-09-23T14:07:24.200294,medium,Saket Commercial Zone,True
+28.643521,77.194278,2026-08-18T21:42:30.200294,large_dump,Karol Bagh Commercial Interchange,True
+28.644578,77.180491,2026-09-16T19:54:18.200294,medium,Karol Bagh Commercial Interchange,True
+28.525194,77.210607,2026-08-11T07:20:19.200294,small_litter,Saket Commercial Zone,True
+28.576737,77.230211,2026-09-15T09:35:24.200294,medium,Lajpat Nagar Commercial Hub,True
+28.639453,77.192497,2026-07-14T18:22:15.200294,small_litter,Random City Scatter,False
+28.65211,77.235223,2026-08-30T20:34:57.200294,medium,Chandni Chowk Market Hub,True
+28.478107,77.114474,2026-08-18T10:47:57.200294,small_litter,Random City Scatter,False
+28.574654,77.230557,2026-07-26T20:25:43.200294,medium,Lajpat Nagar Commercial Hub,True
+28.718873,77.126424,2026-09-10T10:29:43.200294,small_litter,Rohini Transport Terminal,True
+28.564893,77.240414,2026-08-31T11:28:32.200294,medium,Lajpat Nagar Commercial Hub,True
+28.722351,77.124091,2026-09-26T15:01:14.200294,medium,Rohini Transport Terminal,True
+28.713064,77.121086,2026-08-02T13:26:50.200294,large_dump,Rohini Transport Terminal,True
+28.534489,77.220226,2026-09-22T10:18:20.200294,medium,Saket Commercial Zone,True
+28.655878,77.221702,2026-09-16T17:13:02.200294,large_dump,Chandni Chowk Market Hub,True
+28.656731,77.228394,2026-07-19T08:31:51.200294,medium,Chandni Chowk Market Hub,True
+28.639015,77.19007,2026-09-30T08:24:51.200294,medium,Karol Bagh Commercial Interchange,True
+28.522806,77.219699,2026-10-01T09:52:24.200294,large_dump,Saket Commercial Zone,True
+28.713973,77.121971,2026-09-20T07:17:52.200294,medium,Rohini Transport Terminal,True
+28.525673,77.219895,2026-09-19T07:32:26.200294,medium,Saket Commercial Zone,True
+28.653627,77.22942,2026-08-29T13:50:26.200294,medium,Chandni Chowk Market Hub,True
+28.648894,77.18681,2026-07-25T07:31:14.200294,medium,Karol Bagh Commercial Interchange,True
+28.618722,77.178744,2026-08-15T10:57:43.200294,small_litter,Random City Scatter,False
+28.479699,77.333014,2026-09-26T21:36:06.200294,small_litter,Random City Scatter,False
+28.521972,77.225424,2026-08-17T19:39:13.200294,medium,Saket Commercial Zone,True
+28.719379,77.12738,2026-10-07T19:35:28.200294,medium,Rohini Transport Terminal,True
+28.639099,77.271585,2026-09-09T11:57:27.200294,small_litter,Random City Scatter,False
+28.537906,77.060464,2026-09-05T11:33:03.200294,small_litter,Random City Scatter,False
+28.475593,77.05169,2026-09-06T07:38:28.200294,small_litter,Random City Scatter,False
+28.730221,77.284563,2026-08-01T17:44:31.200294,large_dump,Random City Scatter,False
+28.720062,77.117084,2026-08-13T17:10:31.200294,medium,Rohini Transport Terminal,True
+28.533698,77.217709,2026-08-18T09:49:53.200294,medium,Saket Commercial Zone,True
+28.638221,77.279096,2026-09-10T08:49:20.200294,small_litter,Random City Scatter,False
+28.590137,77.192891,2026-08-05T09:09:16.200294,small_litter,Random City Scatter,False
+28.455845,77.120669,2026-07-22T14:53:02.200294,medium,Random City Scatter,False
+28.67007,77.144031,2026-09-12T14:23:11.200294,medium,Random City Scatter,False
+28.745761,77.110177,2026-10-01T18:43:01.200294,small_litter,Random City Scatter,False
+28.630479,77.234647,2026-09-17T11:49:28.200294,large_dump,Random City Scatter,False
+28.643743,77.193577,2026-07-16T07:34:46.200294,small_litter,Karol Bagh Commercial Interchange,True
+28.512335,77.220751,2026-08-14T11:19:31.200294,medium,Saket Commercial Zone,True
+28.56356,77.243692,2026-08-28T21:05:33.200294,medium,Lajpat Nagar Commercial Hub,True
+28.512718,77.211568,2026-07-15T21:29:14.200294,medium,Saket Commercial Zone,True
+28.568757,77.166234,2026-10-07T16:57:36.200294,small_litter,Random City Scatter,False
+28.582054,77.245082,2026-08-28T12:29:10.200294,medium,Lajpat Nagar Commercial Hub,True
+28.459806,77.189142,2026-07-28T14:40:44.200294,small_litter,Random City Scatter,False
+28.515243,77.144083,2026-09-20T11:19:43.200294,medium,Random City Scatter,False
+28.532038,77.215025,2026-10-01T07:01:29.200294,medium,Saket Commercial Zone,True
+28.624235,77.132242,2026-09-01T18:37:31.200294,small_litter,Random City Scatter,False
+28.547627,77.155498,2026-08-20T12:02:07.200294,medium,Random City Scatter,False
+28.570517,77.246178,2026-10-01T18:53:55.200294,medium,Lajpat Nagar Commercial Hub,True
+28.689307,77.052079,2026-07-18T18:03:27.200294,medium,Random City Scatter,False
+28.529574,77.216603,2026-08-17T14:33:55.200294,large_dump,Saket Commercial Zone,True
+28.465279,77.327191,2026-09-22T20:54:20.200294,small_litter,Random City Scatter,False
+28.504058,77.099172,2026-09-27T16:55:27.200294,small_litter,Random City Scatter,False
+28.549351,77.081666,2026-07-28T20:12:13.200294,small_litter,Random City Scatter,False
+28.652681,77.235252,2026-08-01T10:14:11.200294,large_dump,Chandni Chowk Market Hub,True
+28.658558,77.233343,2026-07-27T19:38:26.200294,medium,Chandni Chowk Market Hub,True
+28.484852,77.244382,2026-08-22T09:55:49.200294,small_litter,Random City Scatter,False
+28.496516,77.324772,2026-09-10T21:58:54.200294,medium,Random City Scatter,False
+28.519429,77.216401,2026-07-22T12:57:26.200294,medium,Saket Commercial Zone,True
+28.712134,77.133896,2026-07-14T20:37:05.200294,large_dump,Rohini Transport Terminal,True
+28.644044,77.089059,2026-08-02T10:49:19.200294,small_litter,Random City Scatter,False
+28.602442,77.192816,2026-07-27T17:32:34.200294,small_litter,Random City Scatter,False
+28.51625,77.193334,2026-08-13T09:27:44.200294,small_litter,Random City Scatter,False
+28.647507,77.201053,2026-07-14T21:23:43.200294,medium,Karol Bagh Commercial Interchange,True
+28.567961,77.240515,2026-09-13T07:13:59.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.579388,77.246595,2026-09-28T11:03:36.200294,medium,Lajpat Nagar Commercial Hub,True
+28.575484,77.244007,2026-09-17T19:35:34.200294,large_dump,Lajpat Nagar Commercial Hub,True
+28.655466,77.199701,2026-08-15T13:49:37.200294,small_litter,Random City Scatter,False
+28.658418,77.225469,2026-08-23T12:16:06.200294,medium,Chandni Chowk Market Hub,True
+28.637115,77.28841,2026-09-07T18:18:11.200294,small_litter,Random City Scatter,False
+28.510159,77.269064,2026-07-13T19:34:51.200294,small_litter,Random City Scatter,False
